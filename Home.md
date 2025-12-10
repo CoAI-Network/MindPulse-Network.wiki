@@ -27,5 +27,6 @@ A living, collaborative resource documenting **the people, ideas, and technologi
 
 ---
 
-**License:** CC BY-SA — CoAI Network Wiki  
+📄 **License:** [CC BY-SA 4.0](License%20%E2%80%94%20CC%20BY-SA%204.0) — CoAI Network Wiki  
 *Built by the community · Curated for responsible AI*
+
