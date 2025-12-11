@@ -2,6 +2,10 @@
 
 A leading AI research company known for advancing large language models, reinforcement learning, and AI safety research.
 
+![OpenAI Logo](https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg)  
+*OpenAI official logo.*
+
+
 ---
 
 ## Table of Contents
