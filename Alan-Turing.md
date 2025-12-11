@@ -2,6 +2,10 @@
 
 Alan Turing (1912–1954) was a British mathematician, logician, and cryptanalyst whose ideas laid the foundations of computer science and modern artificial intelligence.
 
+![Alan Turing](https://upload.wikimedia.org/wikipedia/commons/a/a1/Alan_Turing_Aged_16.jpg)  
+*Alan Turing, pioneer of modern computing.*
+
+
 ---
 
 ## Table of Contents
