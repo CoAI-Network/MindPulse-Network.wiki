@@ -1,6 +1,6 @@
 # CoAI Network — AI Knowledge Wiki
 
-A living, collaborative resource documenting **the people, ideas, technologies, and breakthroughs shaping Artificial Intelligence** — past, present, and future.
+A living, collaborative resource documenting **the people, ideas, technologies, breakthroughs, and ethical frameworks shaping Artificial Intelligence** — past, present, and future.
 
 This Wiki is part of the CoAI Network ecosystem, dedicated to **responsible, human-centered AI**.
 
@@ -14,7 +14,7 @@ This Wiki is part of the CoAI Network ecosystem, dedicated to **responsible, hum
 - [Ethics & Regulations](#ethics--regulations)
 - [Key Papers](#key-papers)
 - [Applications](#applications)
-- [Responsible AI Timeline](#responsible-ai-timeline)
+- [Responsible AI Timeline](Responsible%20AI%20Timeline)
 - [Emerging Voices in Responsible AI](#emerging-voices-in-responsible-ai)
 - [How to Contribute](#how-to-contribute)
 - [License](#license)
@@ -33,28 +33,28 @@ This Wiki is part of the CoAI Network ecosystem, dedicated to **responsible, hum
 ## 🏢 Companies & Labs
 - [OpenAI](OpenAI)
 - [DeepMind](DeepMind)
-- [Anthropic](Anthropic) *(to add)*
+- [Anthropic](Anthropic) *(coming soon)*
 
 ---
 
 ## 🤖 Models
 - [GPT Series](GPT%20Series)
 - [Gemini](Gemini)
-- [Claude](Claude) *(to add)*
+- [Claude](Claude) *(coming soon)*
 
 ---
 
 ## 🛠️ Tools & Frameworks
 - [PyTorch](PyTorch)
 - [Hugging Face](Hugging%20Face)
-- [TensorFlow](TensorFlow) *(to add)*
+- [TensorFlow](TensorFlow) *(coming soon)*
 
 ---
 
 ## 🧩 Ethics & Regulations
 - [AI Ethics](AI%20Ethics)
-- [EU AI Act](EU%20AI%20Act) *(to add)*
 - [Responsible AI Timeline](Responsible%20AI%20Timeline)
+- [EU AI Act](EU%20AI%20Act) *(coming soon)*
 
 ---
 
@@ -67,7 +67,7 @@ This Wiki is part of the CoAI Network ecosystem, dedicated to **responsible, hum
 ## ⚙️ Applications
 - [AI in Healthcare](AI%20in%20Healthcare)
 - [AI in Education](AI%20in%20Education)
-- [AI in Industry](AI%20in%20Industry) *(to add)*
+- [AI in Industry](AI%20in%20Industry) *(coming soon)*
 
 ---
 
@@ -82,24 +82,22 @@ This Wiki grows through shared effort — **everyone is welcome to help**.
 
 ## 🟦 Getting Started
 1. Browse categories through the Home page.  
-2. Create or edit a page by using the [Template](Template).  
+2. Create or edit a page using the [Template](Template).  
 3. Follow the style guidelines:  
    - One H1 title per page  
    - Add a Table of Contents  
-   - Include cross-references  
-   - Cite official or reliable sources  
-4. Add images (CC BY-SA, CC0, or Wikimedia Commons).  
-5. Discuss ideas or changes in:  
-   - **GitHub Discussions**  
-   - **Discord #wiki**
+   - Use cross-references  
+   - Add citations and official links  
+   - Use images under CC0, CC BY, CC BY-SA or Wikimedia Commons  
+4. Open a discussion in **GitHub Discussions** or join **Discord (#wiki)** for coordination.
 
-## 🟩 Contribution Types
-- Adding new entries  
-- Improving existing pages  
-- Adding citations  
-- Expanding historical or ethical context  
-- Adding cross-references  
-- Suggesting new categories  
+## 🟩 Ways to Contribute
+- Create new articles  
+- Expand or refine existing pages  
+- Add citations  
+- Add historical or ethical context  
+- Add visuals or cross-references  
+- Suggest new categories or improve structure  
 
 ---
 
