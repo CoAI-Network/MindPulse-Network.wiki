@@ -1,26 +1,56 @@
 # Alan Turing
 
-**Summary**  
-Alan Turing (1912–1954) was a pioneering mathematician whose theoretical work laid the foundation of modern computing and concepts of machine intelligence.
-
-## Why he matters
-Turing introduced the idea of a **universal machine** and later proposed the first formal test for machine intelligence, shaping both computer science and early AI philosophy.
-
-## Key contributions
-- **Turing Machine** — formal model of computation
-- **Breaking the Enigma code** during WWII (Bletchley Park)
-- **“Imitation Game”** → what we now call the Turing Test (1950)
-
-## Selected references
-- “Alan Turing.” Wikipedia  
-  https://en.wikipedia.org/wiki/Alan_Turing
-- Paper: *Computing Machinery and Intelligence* (Mind, 1950)
-
-## Useful links
-- The Turing Archive for the History of Computing: http://www.turingarchive.org/
-- Bletchley Park official site
+Alan Turing (1912–1954) was a British mathematician, logician, and cryptanalyst whose ideas laid the foundations of computer science and modern artificial intelligence.
 
 ---
 
-*Page curated by CoAI Network · Expand with more academic sources*  
-CC BY-SA
+## Table of Contents
+- [Early Life](#early-life)
+- [Major Contributions](#major-contributions)
+- [The Turing Test](#the-turing-test)
+- [Legacy](#legacy)
+- [Cross-References](#cross-references)
+- [References](#references)
+
+---
+
+## Early Life
+Born in London, Turing showed extraordinary aptitude for mathematics and logic from a young age.
+
+---
+
+## Major Contributions
+### 🔹 Turing Machine (1936)
+Defined the fundamental model of computation.
+
+### 🔹 Cryptanalysis at Bletchley Park
+Key figure in breaking the German Enigma code.
+
+### 🔹 Foundations of AI
+Envisioned machines capable of reasoning, learning, and understanding.
+
+---
+
+## The Turing Test
+In 1950, Turing formalized the question:  
+**"Can machines think?"**
+
+He proposed what became known as the **Turing test**.
+
+---
+
+## Legacy
+- Pioneer of computation  
+- Foundational figure in AI  
+- Recognized posthumously with global honors  
+
+---
+
+## Cross-References
+- [Ada Lovelace](Ada%20Lovelace)  
+- [Responsible AI Timeline](Responsible%20AI%20Timeline)  
+
+---
+
+## References
+- Wikipedia: https://en.wikipedia.org/wiki/Alan_Turing  
