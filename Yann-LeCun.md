@@ -4,8 +4,8 @@ Yann LeCun (born 1960) is a French computer scientist and one of the most influe
 
 He is the **Chief AI Scientist at Meta (Facebook)** and a professor at New York University (NYU). LeCun is a leading advocate for an **open, decentralized, and scientifically grounded approach** to AI development.
 
-![Yann LeCun](https://upload.wikimedia.org/wikipedia/commons/3/32/Yann_LeCun_-_Wikimedia_2018.jpg)  
-*Yann LeCun, pioneer of deep learning and inventor of convolutional neural networks.*
+![Yann LeCun](https://raw.githubusercontent.com/CoAI-Network/coai-network/main/assets/yanlecun2025.jpg)
+*Yann LeCun speaking at the "AI, Science and Society" conference. | Photo Credit: École polytechnique from Paris, License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/deed.en).*
 
 ---
 
