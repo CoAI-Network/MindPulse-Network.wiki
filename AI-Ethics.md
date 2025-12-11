@@ -1,80 +1,91 @@
-# TensorFlow
+# AI Ethics
 
-A major open-source machine learning framework developed by Google, widely used in industry and production environments.
+A multidisciplinary field focused on ensuring that artificial intelligence systems are developed and deployed in ways that are fair, transparent, safe, and aligned with human values.
 
 ---
 
 ## Table of Contents
 - [Overview](#overview)
-- [Origins & History](#origins--history)
-- [Key Features](#key-features)
-- [TensorFlow vs. PyTorch](#tensorflow-vs-pytorch)
-- [Ecosystem](#ecosystem)
-- [Use Cases](#use-cases)
+- [Core Ethical Principles](#core-ethical-principles)
+- [Key Questions in AI Ethics](#key-questions-in-ai-ethics)
+- [Major Ethical Frameworks](#major-ethical-frameworks)
+- [Challenges & Risks](#challenges--risks)
+- [Global Standards & Regulations](#global-standards--regulations)
 - [Related Pages](#related-pages)
 - [References](#references)
 
 ---
 
 ## Overview
-**TensorFlow** is an open-source machine learning framework released by Google Brain in 2015.  
-It became the dominant deep learning library in the late 2010s and remains widely used for production-scale ML and mobile applications.
+**AI Ethics** combines philosophy, computer science, sociology, law, and public policy.  
+It examines how AI affects individuals, communities, institutions, and society as a whole.
+
+Its goal:  
+**build AI that enhances human dignity, autonomy, fairness, and wellbeing.**
 
 ---
 
-## Origins & History
-TensorFlow evolved from **Google DistBelief**, an internal deep learning system.  
-It became one of the earliest large-scale ML frameworks to:
-- support distributed training  
-- offer production-ready deployment tools  
-- integrate visualization tools (TensorBoard)  
+## Core Ethical Principles
+Most frameworks converge on the following pillars:
+
+- **Transparency** — AI systems should be understandable and explainable.  
+- **Fairness** — Avoid bias, discrimination, and unjust outcomes.  
+- **Accountability** — Clear responsibility for AI actions and decisions.  
+- **Privacy** — Protect personal data and uphold consent.  
+- **Safety & Robustness** — Systems should behave reliably under varied conditions.  
+- **Human-Centered Design** — Technology should serve people, not replace or harm them.  
+- **Inclusivity** — AI should benefit all communities equitably.
 
 ---
 
-## Key Features
-- static computation graph (TF 1.x)  
-- eager execution (TF 2.x)  
-- strong production ecosystem  
-- TensorFlow Lite for mobile  
-- TensorFlow Serving for deployment  
-- Keras as its high-level API  
+## Key Questions in AI Ethics
+- How do we identify and mitigate bias in datasets and models?  
+- Who is responsible when an AI system causes harm?  
+- How transparent should frontier models be?  
+- How do we balance innovation with regulation?  
+- What is the role of AI in democratic societies?  
+- How can marginalized populations be protected?  
 
 ---
 
-## TensorFlow vs. PyTorch
-While **PyTorch** dominates research, **TensorFlow** excels in:
-- large deployments  
-- mobile inference  
-- enterprise and cloud integration  
-
-Many organizations use both frameworks depending on the use case.
-
----
-
-## Ecosystem
-- **Keras** (model building)  
-- **TensorBoard** (visualization)  
-- **TensorFlow Lite** (mobile & embedded)  
-- **TensorFlow Extended (TFX)** (ML pipelines)  
+## Major Ethical Frameworks
+- **EU High-Level Expert Group on AI** — “Trustworthy AI Guidelines”  
+- **OECD AI Principles** (adopted by 46+ countries)  
+- **UNESCO AI Ethics Recommendation (2021)**  
+- **US NIST AI Risk Management Framework (RMF)**  
+- **Constitutional AI (Anthropic)**  
+- **RLHF / RLAIF alignment** (OpenAI, DeepMind, Anthropic)
 
 ---
 
-## Use Cases
-- healthcare diagnostics  
-- recommendation systems  
-- mobile AI  
-- robotics  
-- financial forecasting  
+## Challenges & Risks
+- dataset bias  
+- model hallucinations  
+- disinformation campaigns  
+- surveillance misuse  
+- autonomy & labor shifts  
+- unpredictable emergent behavior  
+- power concentration in corporations  
+
+---
+
+## Global Standards & Regulations
+See also:  
+- [EU AI Act](EU%20AI%20Act)  
+- NIST RMF  
+- OECD AI governance standards  
 
 ---
 
 ## Related Pages
-- [PyTorch](PyTorch)  
-- [Hugging Face](Hugging%20Face)  
-- [GPT Series](GPT%20Series)
+- [Responsible AI Timeline](Responsible%20AI%20Timeline)  
+- [Anthropic](Anthropic)  
+- [OpenAI](OpenAI)  
+- [DeepMind](DeepMind)  
 
 ---
 
 ## References
-- Official: https://www.tensorflow.org  
-- Wikipedia: https://en.wikipedia.org/wiki/TensorFlow  
+- UNESCO: https://unesdoc.unesco.org/ark:/48223/pf0000377895  
+- OECD Principles: https://oecd.ai  
+- Wikipedia: https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence  
