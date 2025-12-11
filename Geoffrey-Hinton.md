@@ -1,25 +1,42 @@
 # Geoffrey Hinton
 
-**Summary**  
-Geoffrey Hinton is a cognitive psychologist and computer scientist known as the “Godfather of Deep Learning.”
-
-## Why he matters
-His research revived neural networks and enabled breakthroughs in **computer vision, speech recognition, and generative models**.
-
-## Key contributions
-- Popularization of **backpropagation**
-- Innovations in **deep neural networks** and representation learning
-- Mentorship of numerous leading AI researchers
-
-## Selected references
-- “Geoffrey Hinton.” Wikipedia  
-  https://en.wikipedia.org/wiki/Geoffrey_Hinton
-- Google Scholar profile with publications
-
-## Useful links
-- Turing Award biography (ACM)
-- Public talks on YouTube (deep learning history)
+Geoffrey Hinton is one of the founding figures of deep learning, known as the “Godfather of AI”.
 
 ---
 
-CC BY-SA — Contribute with new references and milestones
+## Table of Contents
+- [Biography](#biography)
+- [Key Contributions](#key-contributions)
+- [Impact](#impact)
+- [Cross-References](#cross-references)
+- [References](#references)
+
+---
+
+## Biography
+Born in 1947 in London, Hinton studied cognitive science and psychology before moving into neural networks.
+
+---
+
+## Key Contributions
+- Backpropagation  
+- Boltzmann machines  
+- Deep learning paradigms  
+- Neural network renaissance (2006)  
+
+---
+
+## Impact
+Hinton’s work enabled breakthroughs such as speech recognition, image classification, and modern LLMs.
+
+---
+
+## Cross-References
+- [Yann LeCun](Yann%20LeCun)  
+- [Demis Hassabis](Demis%20Hassabis)  
+- [Transformer architecture](Transformer%20architecture)
+
+---
+
+## References
+- Wikipedia: https://en.wikipedia.org/wiki/Geoffrey_Hinton
