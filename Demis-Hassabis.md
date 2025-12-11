@@ -4,8 +4,8 @@ Demis Hassabis (born 1976) is a British artificial intelligence researcher, neur
 
 Hassabis is recognized as one of the most influential figures in modern artificial intelligence, combining neuroscience-inspired approaches with large-scale computational research.
 
-![Demis Hassabis](https://upload.wikimedia.org/wikipedia/commons/6/6e/Demis_Hassabis_in_2017_%28cropped%29.jpg)  
-*Demis Hassabis, co-founder of DeepMind and global AI pioneer.*
+![Demis Hassabis](https://raw.githubusercontent.com/CoAI-Network/coai-network/main/assets/demishassabis2024.jpg)
+*Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry. | Photo Credit: John Sears, License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).*
 
 ---
 
