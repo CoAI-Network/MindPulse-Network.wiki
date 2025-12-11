@@ -1,25 +1,42 @@
 # Demis Hassabis
 
-**Summary**  
-Demis Hassabis is the co-founder and CEO of DeepMind, overseeing landmark AI achievements including AlphaGo and AlphaFold.
-
-## Why he matters
-His leadership showed that AI can **solve real-world scientific problems** like protein folding, not only games.
-
-## Key contributions
-- Deep reinforcement learning → AlphaGo, MuZero
-- **AlphaFold** → major advance in computational biology
-- Bridging neuroscience and AI research
-
-## Selected references
-- “Demis Hassabis.” Wikipedia  
-  https://en.wikipedia.org/wiki/Demis_Hassabis
-- Nature: AlphaFold publication
-
-## Useful links
-- DeepMind Research overview page
-- Talks and interviews on neuroscience and AI alignment
+Demis Hassabis is the co-founder and CEO of DeepMind, known for pioneering advances in reinforcement learning and general AI.
 
 ---
 
-CC BY-SA — Expand with further results and lab initiatives
+## Table of Contents
+- [Early Life](#early-life)
+- [Work at DeepMind](#work-at-deepmind)
+- [Scientific Contributions](#scientific-contributions)
+- [Cross-References](#cross-references)
+- [References](#references)
+
+---
+
+## Early Life
+A child chess prodigy and game developer who later turned to neuroscience and AI.
+
+---
+
+## Work at DeepMind
+Founded DeepMind in 2010. Led major breakthroughs including:  
+- AlphaGo  
+- AlphaZero  
+- AlphaFold  
+- MuZero  
+
+---
+
+## Scientific Contributions
+Combines neuroscience insights with machine learning to pursue general intelligence.
+
+---
+
+## Cross-References
+- [AlphaGo 2016](AlphaGo%202016)  
+- [DeepMind](DeepMind)  
+
+---
+
+## References
+- Wikipedia: https://en.wikipedia.org/wiki/Demis_Hassabis
