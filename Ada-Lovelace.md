@@ -2,8 +2,9 @@
 
 Ada Lovelace (1815–1852) was an English mathematician and writer whose insights into Charles Babbage’s Analytical Engine made her the **first computer programmer in history**. Her work anticipated concepts such as symbolic manipulation, algorithms, and machine creativity — more than a century before modern computers existed.
 
-![Ada Lovelace](https://upload.wikimedia.org/wikipedia/commons/0/0f/Ada_Lovelace_portrait.jpg)  
+![Ada Lovelace](https://upload.wikimedia.org/wikipedia/commons/0/0f/Ada_Lovelace_Chalon_portrait.jpg)  
 *Ada Lovelace, often considered the world's first computer programmer.*
+
 
 ---
 
