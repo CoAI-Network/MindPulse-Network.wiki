@@ -2,6 +2,9 @@
 
 Ada Lovelace (1815–1852) is widely regarded as the first computer programmer and a visionary in early computational theory.
 
+![Ada Lovelace](https://commons.wikimedia.org/wiki/File:Ada_Lovelace_Chalon_portrait.jpg)  
+*Ada Lovelace, visionary of early programming.*
+
 ---
 
 ## Table of Contents
