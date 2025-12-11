@@ -2,8 +2,8 @@
 
 Geoffrey Hinton (born 1947) is a British-Canadian cognitive psychologist and computer scientist known as the **“Godfather of AI”** for his pioneering work in **neural networks** and **deep learning**. His ideas — once considered fringe — underpin many of today’s most advanced AI systems, including modern speech recognition, computer vision, and large language models.
 
-![Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton#/media/File:SD_2025_-_Geoffrey_Hinton_01.jpg)
-*Geoffrey Hinton speaking at Collision conference (2024).*
+![Geoffrey Hinton](https://upload.wikimedia.org/wikipedia/commons/e/e9/Geoffrey_Hinton_2016.jpg)
+*Geoffrey Hinton en la Ceremonia de Premios BBVA Fronteras del Conocimiento (2016).*
 
 
 
