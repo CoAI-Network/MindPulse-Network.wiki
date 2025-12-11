@@ -2,6 +2,9 @@
 
 Geoffrey Hinton is one of the founding figures of deep learning, known as the “Godfather of AI”.
 
+![Geoffrey Hinton](https://www.nobelprize.org/images/laureates/1038-portrait.jpg)  
+*Geoffrey Hinton, pioneer of deep learning.*
+
 ---
 
 ## Table of Contents
