@@ -1,45 +1,69 @@
 # AlphaGo (2016)
 
-**AlphaGo** is a landmark AI system developed by DeepMind that, in 2016, became the first program to defeat a Go world champion under full tournament conditions.
-
-This event is widely considered one of the most significant breakthroughs in artificial intelligence history.
+The first artificial intelligence system to defeat a world champion in Go — a historic milestone in AI.
 
 ---
 
-## Why AlphaGo was revolutionary
-
-### 🧠 Mastery of an extremely complex game  
-Go has **more possible board states than atoms in the observable universe** — making brute-force search impossible.
-
-### 🏆 Historic victories  
-- Lee Sedol (9-dan world champion) — AlphaGo won 4–1  
-- Fan Hui (European champion) — AlphaGo won 5–0  
-
-### 🧩 Core Innovations  
-- Deep reinforcement learning  
-- Policy networks + value networks  
-- Monte Carlo Tree Search guided by neural intuition  
-- Self-play learning at massive scale  
+## Table of Contents
+- [Overview](#overview)
+- [Why Go Was Considered “Impossible”](#why-go-was-considered-impossible)
+- [How AlphaGo Worked](#how-alphago-worked)
+- [Lee Sedol Match](#lee-sedol-match)
+- [Legacy & Impact](#legacy--impact)
+- [Related Systems](#related-systems)
+- [References](#references)
 
 ---
 
-## Scientific and cultural impact
-- Demonstrated the power of learning + search  
-- Accelerated the shift toward deep RL  
-- Inspired breakthroughs like **AlphaZero** and **MuZero**  
-- Sparked global conversations about the future of AI  
+## Overview
+**AlphaGo**, developed by **DeepMind**, made history in **March 2016** by defeating world champion **Lee Sedol (9-dan)**  
+— one of the greatest achievements in artificial intelligence.
 
 ---
 
-## Cross-references
-- See also:  
-  [DeepMind](DeepMind) ·  
-  ["Attention is All You Need"](Attention%20Is%20All%20You%20Need) ·  
-  [AI in Games (future)](AI%20in%20Games)
+## Why Go Was Considered “Impossible”
+- Board complexity far exceeds chess  
+- Too many possible positions for brute-force search  
+- Required intuition-like pattern recognition  
+- Needed value estimation, not just search  
+
+It was widely believed superhuman AI was decades away.
+
+---
+
+## How AlphaGo Worked
+AlphaGo combined:
+- **Policy networks** → to choose promising moves  
+- **Value networks** → to evaluate board positions  
+- **Monte Carlo Tree Search (MCTS)** → strategic exploration  
+- **Reinforcement learning** → self-play improvement  
+- **Supervised learning** → trained from human expert games  
+
+---
+
+## Lee Sedol Match
+Score: **4–1 for AlphaGo**
+
+Most iconic moment:  
+**Lee Sedol’s “Move 78” in Game 4**, considered one of the greatest moves in Go history.
+
+---
+
+## Legacy & Impact
+- foundational work for **AlphaZero**  
+- breakthrough for **deep reinforcement learning**  
+- inspired AI for science (e.g., **AlphaFold**)  
+- changed global perception of AI’s capabilities  
+
+---
+
+## Related Systems
+- [DeepMind](DeepMind)  
+- AlphaZero  
+- [GPT Series](GPT%20Series)
 
 ---
 
 ## References
-- Wikipedia: https://en.wikipedia.org/wiki/AlphaGo  
-- DeepMind: https://deepmind.google/research/case-studies/alphago-the-story-so-far  
-- Nature Paper: https://www.nature.com/articles/nature16961
+- Nature paper (2016): https://www.nature.com/articles/nature16961  
+- Wikipedia — AlphaGo: https://en.wikipedia.org/wiki/AlphaGo  
