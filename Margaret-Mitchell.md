@@ -1,60 +1,94 @@
 # Margaret Mitchell
 
-Margaret Mitchell is a leading researcher in ethical AI, best known for co-founding the Ethical AI team at Google and advancing fairness, dataset transparency, and model documentation practices.
+Margaret Mitchell is an American computer scientist known for her pioneering work in **AI ethics, large-scale model responsibility, bias mitigation, dataset documentation, and sociotechnical model evaluation**. She is co-founder of Google’s Ethical AI team and currently Chief Ethics Scientist at Hugging Face, where she focuses on responsible development and deployment of foundation models.
+
+Mitchell’s work has shaped global conversations about **transparency, fairness, and accountability** in machine learning systems.
+
+![Margaret Mitchell](https://upload.wikimedia.org/wikipedia/commons/6/63/Margaret_Mitchell_%28Google_AI%29.jpg)  
+*Margaret Mitchell, leading researcher in Responsible AI and co-founder of Google’s Ethical AI team.*
 
 ---
 
 ## Table of Contents
-- [Overview](#overview)
-- [Key Contributions](#key-contributions)
-- [Impact Areas](#impact-areas)
-- [Selected Works](#selected-works)
-- [Related Pages](#related-pages)
+- [Early Life & Background](#early-life--background)
+- [Research Focus](#research-focus)
+- [Major Contributions](#major-contributions)
+  - [Ethical AI Team at Google](#ethical-ai-team-at-google)
+  - [Model Cards](#model-cards)
+  - [Bias & Fairness Research](#bias--fairness-research)
+  - [_Stochastic Parrots_ Debate](#stochastic-parrots-debate)
+- [Industry & Policy Impact](#industry--policy-impact)
+- [Ethical Perspectives](#ethical-perspectives)
+- [Awards & Recognition](#awards--recognition)
+- [Legacy & Ongoing Influence](#legacy--ongoing-influence)
+- [Cross-References](#cross-references)
 - [References](#references)
 
 ---
 
-## Overview
-Meg Mitchell is one of the foundational figures shaping the **documentation and transparency** movement in modern machine learning.
+## Early Life & Background
+Margaret Mitchell earned her PhD in Computer Science from the **University of Aberdeen**, where her work focused on natural language generation and computational linguistics.
 
-Her work spans:
-- fairness in computer vision  
-- dataset governance  
-- model cards  
-- participatory AI ethics
+Before joining Google, she worked at:
+- the University of Washington  
+- Johns Hopkins University  
+- Microsoft Research  
 
-She later joined Hugging Face as Head of AI Ethics.
-
----
-
-## Key Contributions
-- Co-creator of **Model Cards**, a standard for transparency in ML systems.  
-- Extensive research on bias in vision models and dataset composition.  
-- Advocate for inclusive AI development and institutional accountability.
+Her early work emphasized the intersection between **language, cognition, and human-centric AI**.
 
 ---
 
-## Impact Areas
-- Responsible dataset design  
-- Documentation and transparency  
-- Ethical governance in industry  
-- Advocacy for ethical research environments  
+## Research Focus
+Mitchell’s research spans several core areas of Responsible AI:
+- **Bias and harm detection** in AI systems  
+- **Transparency and documentation** for datasets and models  
+- **Ethical evaluation** of large language models  
+- **Human-centered approaches** to machine learning  
+- **Safety and governance of foundation models**  
+
+Her work is deeply interdisciplinary, combining:
+- computer science  
+- social sciences  
+- linguistics  
+- ethics  
 
 ---
 
-## Selected Works
-- *Model Cards for Model Reporting*  
-- Numerous publications on dataset bias and evaluation  
+## Major Contributions
+
+### 🔹 Ethical AI Team at Google
+Mitchell co-founded Google’s **Ethical AI** team alongside **Timnit Gebru**, forming one of the world’s first high-impact applied ethics research groups within a major tech company.
+
+The team focused on:
+- evaluating model harms  
+- developing fairness benchmarks  
+- auditing internal systems  
+- advocating for transparency and accountability  
+
+Their work placed Google at the center of global discussions about ethical AI — and later also sparked major controversies.
 
 ---
 
-## Related Pages
-- [Hugging Face](Hugging%20Face)  
-- [AI Ethics](AI%20Ethics)  
-- [Emerging Voices in Responsible AI](Emerging%20Voices%20in%20Responsible%20AI)
+### 🔹 Model Cards
+One of Mitchell’s most influential contributions is **Model Cards** — a standardized framework for documenting machine learning models.
+
+Model Cards include:
+- intended use  
+- limitations  
+- performance across demographic groups  
+- ethical considerations  
+- dataset descriptions  
+
+They have become a **de facto standard** across industry and academia, influencing:
+- AI policy  
+- auditing practices  
+- Hugging Face's model documentation  
+- Google’s internal governance standards  
 
 ---
 
-## References
-- Wikipedia: https://en.wikipedia.org/wiki/Margaret_Mitchell_(researcher)  
-- Papers with Code profile  
+### 🔹 Bias & Fairness Research
+Mitchell has worked extensively on uncovering and mitigating:
+- representational bias  
+- dataset imbalance  
+- downs
