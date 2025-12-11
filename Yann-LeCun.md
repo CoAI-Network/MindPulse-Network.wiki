@@ -2,6 +2,9 @@
 
 Pioneer of deep learning, convolutional neural networks (CNNs) and modern AI systems.
 
+![Yann LeCun](https://www.heidelberg-laureate-forum.org/fileadmin/HLFF/Laureates/lecun.jpg)  
+*Yann LeCun, Turing Award laureate and deep learning pioneer.*
+
 ---
 
 ## Table of Contents
