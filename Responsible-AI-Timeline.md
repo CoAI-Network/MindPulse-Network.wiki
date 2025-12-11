@@ -1,73 +1,64 @@
 # Responsible AI Timeline
 
-A chronological view of the key milestones that shaped the ethical, social, and technological landscape of Artificial Intelligence.
+A chronological overview of key milestones in the development of ethical, safe, and human-centered artificial intelligence.
 
 ---
 
-## **Table of Contents**
-- [Early Foundations (1940–1980)](#early-foundations-19401980)
-- [Modern Machine Learning (1980–2010)](#modern-machine-learning-19802010)
-- [Deep Learning Era (2010–2016)](#deep-learning-era-20102016)
-- [Responsible AI Emerges (2016–2020)](#responsible-ai-emerges-20162020)
-- [Frontier Models & Global Regulation (2020–Today)](#frontier-models--global-regulation-2020today)
+## Table of Contents
+- [1940s–1960s: Origins of Ethical Thought](#1940s1960s-origins-of-ethical-thought)
+- [1970s–1990s: Formal Questions Emerge](#1970s1990s-formal-questions-emerge)
+- [2000s: Data Ethics & Early ML Risks](#2000s-data-ethics--early-ml-risks)
+- [2010s: Modern AI Ethics Begins](#2010s-modern-ai-ethics-begins)
+- [2020s: Governance, Alignment & Regulation](#2020s-governance-alignment--regulation)
+- [Related Pages](#related-pages)
 - [References](#references)
 
 ---
 
-## Early Foundations (1940–1980)
-- **1943** — McCulloch & Pitts propose the first mathematical neuron.  
+## 1940s–1960s: Origins of Ethical Thought
+- **1942** — Isaac Asimov’s *Three Laws of Robotics*.  
 - **1950** — Alan Turing publishes *Computing Machinery and Intelligence*.  
-- **1956** — Dartmouth Workshop: the birth of “Artificial Intelligence”.  
-- **1960s–1980s** — Symbolic AI, expert systems, early robotics.
-
-Cross-refs:  
-[Alan Turing](Alan%20Turing) · [Ada Lovelace](Ada%20Lovelace)
+- **1960** — Norbert Wiener identifies ethical risks in autonomous systems.
 
 ---
 
-## Modern Machine Learning (1980–2010)
-- Rise of neural nets, backpropagation (1986).
-- Foundational ML methods: SVMs, decision trees, boosting.
-- Explosion of statistical learning.
-
-Cross-refs:  
-[Geoffrey Hinton](Geoffrey%20Hinton)
+## 1970s–1990s: Formal Questions Emerge
+- **1976** — Joseph Weizenbaum warns about anthropomorphism in ELIZA.  
+- **1987** — Early expert systems raise accountability questions.  
+- **1997** — Garry Kasparov vs. Deep Blue sparks debates on human–AI competition.
 
 ---
 
-## Deep Learning Era (2010–2016)
-- **2012** — AlexNet wins ImageNet, deep learning explodes.
-- **2014** — GANs proposed by Ian Goodfellow.
-- **2016** — AlphaGo defeats Lee Sedol in Go, major cultural milestone.
-
-Cross-refs:  
-[AlphaGo 2016](AlphaGo%202016) · [Transformer architecture](Transformer%20architecture)
+## 2000s: Data Ethics & Early ML Risks
+- **2002–2014** — Increasing concerns about surveillance capitalism.  
+- **2008** — Facial recognition bias becomes widely documented.  
+- **2012** — ImageNet revolution starts large-scale deep learning.
 
 ---
 
-## Responsible AI Emerges (2016–2020)
-- Growing concerns about algorithmic bias, fairness, transparency.
-- Foundational papers in ethical AI.
-- **2018–2020** — Ethical guidelines from EU, OECD, UNESCO, major labs.
-- Rise of independent ethics voices.
-
-Cross-refs:  
-[AI Ethics](AI%20Ethics) · [Emerging Voices](Emerging%20Voices%20in%20Responsible%20AI)
+## 2010s: Modern AI Ethics Begins
+- **2016** — AlphaGo victory triggers global focus on AI power.  
+- **2017–2018** — Algorithmic bias scandals (COMPAS, Amazon hiring model).  
+- **2019** — Google, OpenAI, and DeepMind publish safety & alignment papers.
 
 ---
 
-## Frontier Models & Global Regulation (2020–Today)
-- Large language models become central to global AI systems.
-- **2023–2025** — Regulation accelerates (EU AI Act, global frameworks).  
-- Responsible AI becomes a core industry requirement.
+## 2020s: Governance, Alignment & Regulation
+- **2021** — UNESCO adopts global AI Ethics Recommendation.  
+- **2022–2024** — “Alignment race” among OpenAI, Anthropic, DeepMind.  
+- **2024** — EU passes the world’s first comprehensive AI regulation: the **EU AI Act**.  
+- **2025** — Global governance frameworks accelerate.
 
-Cross-refs:  
-[GPT Series](GPT%20Series) · [Claude](Claude) · [Gemini](Gemini)  
+---
+
+## Related Pages
+- [AI Ethics](AI%20Ethics)  
+- [EU AI Act](EU%20AI%20Act)  
+- [AlphaGo](AlphaGo)  
 
 ---
 
 ## References
-- EU AI Act  
-- OECD AI Principles  
-- UNESCO AI Ethics Framework  
-- Wikipedia (AI History)
+- UNESCO (2021) AI Ethics Recommendation  
+- EU AI Act documentation  
+- Wikipedia timelines of artificial intelligence  
