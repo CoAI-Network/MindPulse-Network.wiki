@@ -1,108 +1,84 @@
 # CoAI Network — AI Knowledge Wiki
 
-A living, collaborative resource documenting **the people, ideas, technologies, breakthroughs, and ethical frameworks shaping Artificial Intelligence** — past, present, and future.
-
-This Wiki is part of the CoAI Network ecosystem, dedicated to **responsible, human-centered AI**.
+A living, collaborative resource documenting **the people, ideas, and technologies shaping Artificial Intelligence** — past, present, and future.
 
 ---
 
-## 📚 Table of Contents
-- [Researchers & Thought Leaders](#researchers--thought-leaders)
-- [Companies & Labs](#companies--labs)
-- [Models](#models)
-- [Tools & Frameworks](#tools--frameworks)
-- [Ethics & Regulations](#ethics--regulations)
-- [Key Papers](#key-papers)
-- [Applications](#applications)
-- [Responsible AI Timeline](Responsible%20AI%20Timeline)
-- [Emerging Voices in Responsible AI](#emerging-voices-in-responsible-ai)
-- [How to Contribute](#how-to-contribute)
-- [License](#license)
+## 📚 Knowledge Base Index
 
----
-
-## 🧑‍🔬 Researchers & Thought Leaders
+### 🧑‍🔬 Researchers & Thought Leaders
 - [Alan Turing](Alan%20Turing)
-- [Ada Lovelace](Ada%20Lovelace)
 - [Geoffrey Hinton](Geoffrey%20Hinton)
 - [Yann LeCun](Yann%20LeCun)
 - [Demis Hassabis](Demis%20Hassabis)
+- [Emerging Voices in Responsible AI](Emerging%20Voices%20in%20Responsible%20AI)
+  - [Deborah Raji](Deborah%20Raji)
+  - [Margaret Mitchell](Margaret%20Mitchell)
+  - [Sasha Costanza-Chock](Sasha%20Costanza-Chock)
 
 ---
 
-## 🏢 Companies & Labs
+### 🏢 Companies & Labs
 - [OpenAI](OpenAI)
 - [DeepMind](DeepMind)
-- [Anthropic](Anthropic) *(coming soon)*
-
----
-
-## 🤖 Models
-- [GPT Series](GPT%20Series)
-- [Gemini](Gemini)
-- [Claude](Claude) *(coming soon)*
-
----
-
-## 🛠️ Tools & Frameworks
-- [PyTorch](PyTorch)
+- [Anthropic](Anthropic)
 - [Hugging Face](Hugging%20Face)
-- [TensorFlow](TensorFlow) *(coming soon)*
 
 ---
 
-## 🧩 Ethics & Regulations
+### 🤖 Models & Architectures
+- [GPT Series](GPT%20Series)
+- [Claude](Claude)
+- [Gemini](Gemini)
+- [AlphaGo](AlphaGo)
+- [Transformer (architecture)](Transformer%20architecture)
+
+---
+
+### 🛠️ Tools & Frameworks
+- [PyTorch](PyTorch)
+- [TensorFlow](TensorFlow)
+
+---
+
+### 🧩 Ethics, Policy & Governance
 - [AI Ethics](AI%20Ethics)
 - [Responsible AI Timeline](Responsible%20AI%20Timeline)
-- [EU AI Act](EU%20AI%20Act) *(coming soon)*
+- [EU AI Act](EU%20AI%20Act)
 
 ---
 
-## 📚 Key Papers
-- ["Attention Is All You Need"](Attention%20Is%20All%20You%20Need)
-- ["AlphaGo 2016"](AlphaGo%202016)
-
----
-
-## ⚙️ Applications
+### ⚙️ Applications of AI
 - [AI in Healthcare](AI%20in%20Healthcare)
 - [AI in Education](AI%20in%20Education)
-- [AI in Industry](AI%20in%20Industry) *(coming soon)*
+- [AI in Industry](AI%20in%20Industry)
 
 ---
 
-## ✨ Emerging Voices in Responsible AI
-- [Emerging Voices in Responsible AI](Emerging%20Voices%20in%20Responsible%20AI)
+## 🌱 Getting Started (How to Contribute)
 
----
+Anyone can help expand the CoAI Wiki.
 
-# How to Contribute
+### 📌 Steps
+1. Browse the Wiki and pick a topic that needs expansion  
+2. Create or edit a page using our [Template](Template)  
+3. Follow the structure:
+   - Title  
+   - TOC  
+   - Overview  
+   - Main content  
+   - Related pages  
+   - References  
+4. Add reputable citations (Wikipedia, Stanford, arXiv, official orgs)  
+5. Submit a Pull Request or propose edits via Discussions  
+6. Ensure content aligns with:
+   - responsible AI  
+   - neutrality & accuracy  
+   - respect for open knowledge  
+   - CC BY-SA licensing  
 
-This Wiki grows through shared effort — **everyone is welcome to help**.
+### 📝 License
+This Wiki is published under **[CC BY-SA 4.0 License](License)**.
 
-## 🟦 Getting Started
-1. Browse categories through the Home page.  
-2. Create or edit a page using the [Template](Template).  
-3. Follow the style guidelines:  
-   - One H1 title per page  
-   - Add a Table of Contents  
-   - Use cross-references  
-   - Add citations and official links  
-   - Use images under CC0, CC BY, CC BY-SA or Wikimedia Commons  
-4. Open a discussion in **GitHub Discussions** or join **Discord (#wiki)** for coordination.
+*Built by the community · Curated for responsible, human-centered AI.*
 
-## 🟩 Ways to Contribute
-- Create new articles  
-- Expand or refine existing pages  
-- Add citations  
-- Add historical or ethical context  
-- Add visuals or cross-references  
-- Suggest new categories or improve structure  
-
----
-
-# License
-This Wiki is licensed under **CC BY-SA 4.0**.  
-See: [License](License)
-
-*Built by the community · Curated for responsible AI · Part of CoAI Network*
