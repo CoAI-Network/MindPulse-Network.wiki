@@ -1,9 +1,9 @@
 # Timnit Gebru
 
+Timnit Gebru is an Eritrean-Ethiopian-American computer scientist and one of the most influential figures in **AI ethics**, **algorithmic fairness**, and **equity in machine learning**. Known for her pioneering research on bias in facial recognition and large-scale AI systems, she has helped reshape global conversations on responsible and transparent artificial intelligence.
+
 ![Timnit Gebru](https://upload.wikimedia.org/wikipedia/commons/8/89/Timnit_Gebru_2023.jpg)  
 *Timnit Gebru — Computer scientist, leading voice in ethical AI, and founder of the Distributed AI Research Institute (DAIR).*
-
-Timnit Gebru is an Eritrean-Ethiopian-American computer scientist and one of the most influential figures in **AI ethics**, **algorithmic fairness**, and **equity in machine learning**. Known for her pioneering research on bias in facial recognition and large-scale AI systems, she has helped reshape global conversations on responsible and transparent artificial intelligence.
 
 She is the founder and executive director of the **Distributed AI Research Institute (DAIR)**, a community-rooted research organization advocating for ethical and inclusive AI development outside big-tech power structures.
 
