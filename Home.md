@@ -7,6 +7,7 @@ A living, collaborative resource documenting **the people, ideas, and technologi
 ## 📚 Knowledge Base Index
 
 ### 🧑‍🔬 Researchers & Thought Leaders
+- [Ada Lovelace](Ada%20Lovelace)
 - [Alan Turing](Alan%20Turing)
 - [Geoffrey Hinton](Geoffrey%20Hinton)
 - [Yann LeCun](Yann%20LeCun)
