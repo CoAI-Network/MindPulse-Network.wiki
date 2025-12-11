@@ -1,80 +1,81 @@
-# DeepMind
+# Gemini (Google DeepMind)
 
-A pioneering AI research company best known for AlphaGo, AlphaFold, and fundamental breakthroughs in deep reinforcement learning.
+A family of multimodal AI models developed by Google DeepMind, designed for reasoning, language, vision, and advanced tool use.
 
 ---
 
 ## Table of Contents
 - [Overview](#overview)
-- [Founding](#founding)
-- [Key Breakthroughs](#key-breakthroughs)
-- [Notable Systems](#notable-systems)
-- [Research Focus](#research-focus)
-- [Key Figures](#key-figures)
+- [Evolution of Gemini](#evolution-of-gemini)
+- [Key Capabilities](#key-capabilities)
+- [Model Variants](#model-variants)
+- [Architecture & Technology](#architecture--technology)
+- [Applications](#applications)
 - [Related Pages](#related-pages)
 - [References](#references)
 
 ---
 
 ## Overview
-**DeepMind** (founded 2010) is a London-based AI research company acquired by Google in 2014.  
-It is recognized as one of the most influential labs in modern artificial intelligence.
+**Gemini** (formerly **Bard** and based on **PaLM** predecessors) is a multimodal AI model suite developed by **Google DeepMind**.  
+Released in late 2023 and expanded through 2024–2025, Gemini focuses on **reasoning**, **vision**, **coding**, and integration with Google’s products.
 
 ---
 
-## Founding
-DeepMind was founded by:
-- Demis Hassabis  
-- Shane Legg  
-- Mustafa Suleyman  
-
-Its goal:  
-**“Solve intelligence to advance science and benefit humanity.”**
+## Evolution of Gemini
+The Gemini lineage includes:
+- Bard → PaLM 2 → Gemini 1  
+- Gemini 1.5 — long-context capabilities  
+- Gemini Ultra — advanced multimodal reasoning  
+- Gemini 2 (2025) — full ecosystem integration and tool coordination  
 
 ---
 
-## Key Breakthroughs
-- **AlphaGo** (2016) — first AI to defeat a world champion at Go  
-- **AlphaZero** — self-learning superhuman system for Go, chess, shogi  
-- **AlphaFold** — solved the 50-year protein folding challenge  
-- **MuZero** — learned planning without a rules engine  
-- **WaveNet** — breakthrough in audio generation
+## Key Capabilities
+- multimodal understanding (images, videos, audio, text)  
+- tool use & function calling  
+- reasoning and planning  
+- code generation and debugging  
+- multilingual support  
+- real-time assistance  
 
 ---
 
-## Notable Systems
-- [AlphaGo](AlphaGo)  
-- AlphaZero  
-- AlphaFold  
-- MuZero  
-- Gato (generalist agent)
+## Model Variants
+- **Gemini Nano** — mobile devices  
+- **Gemini Pro** — general-purpose AI  
+- **Gemini Ultra** — frontier model for reasoning and multimodal tasks  
+- **Gemini 1.5 / 2.0** — extended context (1M+ tokens)  
 
 ---
 
-## Research Focus
+## Architecture & Technology
+Gemini integrates:
+- transformer-based architecture  
+- mixture-of-experts scaling  
+- multimodal encoders/decoders  
 - reinforcement learning  
-- world models  
-- scientific discovery  
-- protein structure prediction  
-- robotics  
-- planning and reasoning systems  
+- safety alignment layers  
 
 ---
 
-## Key Figures
-- Demis Hassabis  
-- Shane Legg  
-- David Silver  
-- Oriol Vinyals  
+## Applications
+- search & education tools  
+- code assistance  
+- data analysis  
+- accessibility features  
+- creative writing  
+- enterprise integrations  
 
 ---
 
 ## Related Pages
+- [DeepMind](DeepMind)  
 - [GPT Series](GPT%20Series)  
-- [AI Ethics](AI%20Ethics)  
+- [Claude](Claude)
 
 ---
 
 ## References
-- DeepMind official: https://deepmind.google  
-- Wikipedia — DeepMind: https://en.wikipedia.org/wiki/DeepMind  
+- Google DeepMind: https://deepmind.google  
+- Wikipedia — Gemini: https://en.wikipedia.org/wiki/Gemini_(language_model)  
