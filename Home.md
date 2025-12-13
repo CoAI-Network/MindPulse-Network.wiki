@@ -66,7 +66,7 @@ A living, collaborative resource documenting **the people, ideas, and technologi
 
 ## 🌱 **Getting Started (How to Contribute)**
 
-Anyone can help expand the CoAI Wiki.  
+Anyone can help expand the MindPulse Wiki.  
 We are building a **community-powered, open and responsible knowledge base**.
 
 ### 📌 Steps
