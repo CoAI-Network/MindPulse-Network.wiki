@@ -1,4 +1,4 @@
-# 🌐 **CoAI Network — AI Knowledge Wiki**
+# 🌐 **MindPulse Network — AI Knowledge Wiki**
 
 A living, collaborative resource documenting **the people, ideas, and technologies shaping Artificial Intelligence** — past, present, and future.
 
