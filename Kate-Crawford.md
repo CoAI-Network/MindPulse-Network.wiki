@@ -2,6 +2,9 @@
 
 **Researcher, writer, and leading voice on the social, political, and environmental impacts of Artificial Intelligence.**
 
+![Kate Crawford](https://github.com/CoAI-Network/MindPulse-Network/raw/main/assets/Kate_Crawford_in_2025_01.jpg)  
+*Image credit: By Cmichel67 - Own work, CC BY-SA 4.0, [source](https://commons.wikimedia.org/w/index.php?curid=178387942)*
+
 ## Overview
 
 Kate Crawford is an Australian scholar and researcher widely recognized for her work on the societal implications of artificial intelligence. Her research examines how AI systems are shaped by power, politics, labor, and material resources, challenging the idea of AI as a neutral or purely technical domain.
