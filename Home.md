@@ -1,100 +1,107 @@
-# 🌐 **MindPulse Network — AI Knowledge Wiki**
+# MindPulse Network
 
-A living, collaborative resource documenting **the people, ideas, and technologies shaping Artificial Intelligence** — past, present, and future.
+**MindPulse Network** is a global, open knowledge network where **artificial intelligence, ethics, research, and opportunity converge**.
 
----
+We explore AI not only as a technology, but as a **social, cultural, political, and planetary force** — shaping how we learn, govern, create, and coexist.
 
-## 📚 **Knowledge Base Index**
+MindPulse is built on three core principles:
 
----
-
-### 🧑‍🔬 **Researchers & Thought Leaders**
-
-#### **Foundational Figures**
-- [Ada Lovelace](Ada%20Lovelace)
-- [Alan Turing](Alan%20Turing)
-- [Geoffrey Hinton](Geoffrey%20Hinton)
-- [Yann LeCun](Yann%20LeCun)
-- [Demis Hassabis](Demis%20Hassabis)
-
-#### **Responsible AI & Emerging Voices**
-- [Emerging Voices in Responsible AI](Emerging%20Voices%20in%20Responsible%20AI)
-  - [Joy Buolamwini](Joy%20Buolamwini)
-  - [Timnit Gebru](Timnit%20Gebru)
-  - [Deborah Raji](Deborah%20Raji)
-  - [Margaret Mitchell](Margaret%20Mitchell)
-  - [Sasha Costanza-Chock](Sasha%20Costanza-Chock)
+- 🔬 **Rigor** — grounded in research, evidence, and primary sources  
+- 🤝 **Community** — open collaboration across disciplines and cultures  
+- 🛡️ **Responsibility** — ethical reflection, transparency, and long-term thinking  
 
 ---
 
-### 🏢 **Companies & Labs**
-- [OpenAI](OpenAI)
-- [DeepMind](DeepMind)
-- [Anthropic](Anthropic)
-- [Hugging Face](Hugging%20Face)
+## What You’ll Find Here
+
+### 📰 News & Editorials
+Carefully curated articles, analysis, and opinion pieces on artificial intelligence, governance, research, and societal impact.
+
+→ See the **News section** on the main site.
 
 ---
 
-### 🤖 **Models & Architectures**
-- [GPT Series](GPT%20Series)
-- [Claude](Claude)
-- [Gemini](Gemini)
-- [AlphaGo](AlphaGo)
-- [Transformer (architecture)](Transformer%20architecture)
+### 📚 The MindPulse Wiki
+A living knowledge base documenting the **people, ideas, institutions, and concepts** shaping the AI landscape.
+
+The wiki focuses on:
+- Foundational researchers and thinkers  
+- Ethical frameworks and governance models  
+- Technical breakthroughs with societal impact  
+- Historical context and emerging debates  
+
+🔗 **Featured entry:**  
+- [Kate Crawford](https://github.com/CoAI-Network/MindPulse-Network/wiki/Kate-Crawford) — Researcher and author of *Atlas of AI*, exploring power, labor, and planetary costs of artificial intelligence.
 
 ---
 
-### 🛠️ **Tools & Frameworks**
-- [PyTorch](PyTorch)
-- [TensorFlow](TensorFlow)
+### 🧠 Key Figures & Thinkers
+
+We document influential voices across disciplines, including:
+
+- Researchers and engineers  
+- Ethicists and philosophers  
+- Policy advisors and institutional leaders  
+- Artists and critical theorists  
+
+Examples:
+- [Geoffrey Hinton](https://github.com/CoAI-Network/MindPulse-Network/wiki/Geoffrey%20Hinton)  
+- [Kate Crawford](https://github.com/CoAI-Network/MindPulse-Network/wiki/Kate-Crawford)
 
 ---
 
-### 🧩 **Ethics, Policy & Governance**
-- [AI Ethics](AI%20Ethics)
-- [Responsible AI Timeline](Responsible%20AI%20Timeline)
-- [EU AI Act](EU%20AI%20Act)
+### 🧭 Core Themes
+
+MindPulse Network explores AI through multiple lenses:
+
+- Responsible and ethical AI  
+- Algorithmic accountability  
+- Environmental and labor impacts  
+- Governance, regulation, and public policy  
+- Education, research, and open knowledge  
+
+This is not marketing.  
+This is **infrastructure for understanding**.
 
 ---
 
-### ⚙️ **Applications of AI**
-- [AI in Healthcare](AI%20in%20Healthcare)
-- [AI in Education](AI%20in%20Education)
-- [AI in Industry](AI%20in%20Industry)
+## Who MindPulse Is For
+
+MindPulse is designed for:
+
+- 🎓 Researchers and academics  
+- 👩‍💻 Developers and engineers  
+- 🚀 Entrepreneurs and builders  
+- 🧑‍🏫 Students and lifelong learners  
+- 🧠 Thinkers, strategists, and humanists  
+- 🏛️ Policymakers and institutions  
+
+If you care about **where AI is going — and why**, this space is for you.
 
 ---
 
-## 🌱 **Getting Started (How to Contribute)**
+## Our Philosophy
 
-Anyone can help expand the MindPulse Wiki.  
-We are building a **community-powered, open and responsible knowledge base**.
+We believe that:
 
-### 📌 Steps
-1. Choose a page to create or expand from the Index  
-2. Use our standard **[Template](Template)**  
-3. Follow the structure:
-   - Title  
-   - Image  
-   - Table of Contents  
-   - Overview  
-   - Main sections  
-   - Cross-References  
-   - References  
-4. Add reputable sources (Wikipedia, arXiv, Stanford, official organizations)  
-5. Maintain a **neutral, factual and responsible AI–aligned tone**  
-6. Submit a Pull Request or propose changes in **GitHub Discussions**  
+> Artificial intelligence should advance **human understanding**, not obscure it.
 
-### 🧭 Contribution Guidelines
-- Write in clear and accessible English  
-- Avoid speculation and unverifiable claims  
-- Add ethical/social context when relevant  
-- Use cross-linking between related Wiki pages  
-- Only include images with **permissive licenses**  
-  (Wikimedia Commons, CC BY, public domain)
+MindPulse Network exists to **connect dots**, surface hidden structures, and support informed, ethical progress — individually and collectively.
 
 ---
 
-## 📝 **License**
-This Wiki is published under **[CC BY-SA 4.0 License](License)**.
+## Get Involved
 
-*Built by the community · Curated for responsible, human-centered AI.*
+MindPulse Network is an open and evolving project.
+
+You can:
+- Read and share articles  
+- Explore and improve the wiki  
+- Propose new entries or corrections  
+- Contribute research, resources, or perspectives  
+
+📬 Community and contribution guidelines will continue to evolve openly.
+
+---
+
+*MindPulse Network — where knowledge, ethics, and opportunity meet.*
