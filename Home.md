@@ -30,8 +30,6 @@ The wiki focuses on:
 - Technical breakthroughs with societal impact  
 - Historical context and emerging debates  
 
-🔗 **Featured entry:**  
-- [Kate Crawford](https://github.com/CoAI-Network/MindPulse-Network/wiki/Kate-Crawford) — Researcher and author of *Atlas of AI*, exploring power, labor, and planetary costs of artificial intelligence.
 
 ---
 
